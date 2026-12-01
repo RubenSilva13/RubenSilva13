@@ -9,18 +9,18 @@ I build backend services and applied AI tools: LLM agents, APIs and full-stack a
 
 ## 🛠️ Tech stack
 
-**Languages:** Python, TypeScript, Swift, Java
-**Backend:** FastAPI, MySQL, REST, JWT
-**Frontend:** Next.js, React, Tailwind
-**AI:** Claude API, LLM agents, RAG
-**DevOps:** Docker, Railway, Vercel, Git
+- **Languages:** Python, TypeScript, Swift, Java
+- **Backend:** FastAPI, MySQL, REST, JWT
+- **Frontend:** Next.js, React, Tailwind
+- **AI:** Claude API, LLM agents, RAG
+- **DevOps:** Docker, Railway, Vercel, Git
 
 ## 🚀 Featured projects
 
 | Project | Description | Stack |
 |---|---|---|
 | [job-search-agent](https://github.com/RubenSilva13/job-search-agent) | AI agent that searches jobs and matches them to a CV | Python, Claude API |
-| [FastApi-Auth-Rest](https://github.com/RubenSilva13/FastApi-Auth-Rest) | Task manager REST API with JWT auth, deployed with Docker | FastAPI, MySQL, Docker |
+| [document-assistant](https://github.com/RubenSilva13/document-assistant) | RAG document assistant with citations and automated evaluation | Python, LLMs, RAG |
 | [LiDAR-capture-ios](https://github.com/RubenSilva13/LiDAR-capture-ios) | iOS LiDAR capture app (final degree project) | Swift |
 | [ruben-portfolio](https://github.com/RubenSilva13/ruben-portfolio) | Personal portfolio website | Next.js, TypeScript |
 
